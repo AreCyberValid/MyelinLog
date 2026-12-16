@@ -1,6 +1,6 @@
 # MyelinLog
 
-Version: 0.60-beta
+Version: 0.61-beta
 
 Android-App (Kotlin, Jetpack Compose) zur persönlichen Dokumentation im Alltag bei Multipler Sklerose:
 täglicher Status mit körperlicher und geistiger Erschöpfung, Symptome, Notizen, schnelle Sprachmemos (Rec),
@@ -10,9 +10,9 @@ für Berichte.
 Die Oberfläche ist dreisprachig (DE / IT / EN) und kann oben rechts in der App umgeschaltet werden.
 Alle Einträge werden standardmäßig lokal auf dem Gerät gespeichert.
 
-## Neu in 0.60-beta
+## Neu in 0.61-beta
 
-**Foto per Kamera.** In Rezepten, Notizen und Arztterminen gibt es jetzt einen Kamera-Knopf. Ein Foto wird
+**Foto per Kamera.** In Medikamenten, Rezepten, Notizen und Arztterminen gibt es jetzt einen Kamera-Knopf. Ein Foto wird
 **nicht** sofort gespeichert: zuerst erscheint ein Prüf-Dialog mit Vorschau, editierbarem Titelvorschlag und
 optionalem Text. Gespeichert wird erst nach „Bestätigen & Speichern"; beim Abbrechen wird die temporäre
 Bilddatei gelöscht. In den Listen ist ein Mini-Bild sichtbar, Antippen öffnet die Großansicht mit Zoom,
@@ -25,6 +25,22 @@ lassen sich dort prüfen und korrigieren.
 **Kalender nur nach ausdrücklicher Zustimmung.** Nach dem Speichern des Termins in MyelinLog fragt die App
 explizit „Ja/Nein", ob der Termin zusätzlich in den Systemkalender eingetragen werden soll. Ohne „Ja" wird
 kein Kalender-Intent gestartet.
+
+**Vollständige Sprachumschaltung (DE / IT / EN).** Kacheln, Knöpfe, Bildschirm-Titel, Dialoge, Foto-Dialoge und
+Statusmeldungen folgen jetzt konsequent der gewählten Sprache; die Texte liegen zentral in `UiTexte.kt`
+(`de` / `it` / `en`). Bereits gespeicherte Einträge bleiben unverändert erhalten.
+
+**Neu in 0.61-beta – Übersetzungen fertiggestellt.** Sämtliche bisher noch deutsch hardkcodierten Bildschirme
+und Dialoge sind jetzt dreisprachig: „Mehr“, „Sonstiges“ (inkl. „Über dieses Projekt“, „Hinweis zur Nutzung“,
+„Rechtliches & Lizenzen“, PayPal- und GitHub-Dialog), „Daten & Berichte“ (Backup, Drucken, Teilen),
+„Rec“ (Sprachmemos inkl. Löschdialog), „Schub-Wächter“ (inkl. Legende), „Check-in“, die gespeicherten
+Statusberichte, die Schnellanleitung (Start-Overlay und 4-Seiten-Dialog) sowie die Details auf der
+Symptom-Seite. Der einzige verbleibende feste Text ist der Produktname „MyelinLog-MS“.
+
+Nicht übersetzt (und bewusst so gelassen): die in den Daten gespeicherten Auswahl-Beschriftungen wie
+Symptome/Gründe, Tageszeiten („Morgens“, „Mittags“, …) und Alarm-Vorlauf („Pünktlich“, „10 Min. vorher“, …).
+Sie sind Teil der gespeicherten Einträge und Wecker; eine Übersetzung oder Migration würde bestehende
+Daten und Erinnerungen zerstören.
 
 Für die Kamera wird beim ersten Foto die Systemberechtigung `CAMERA` angefragt; Bilder liegen im privaten
 App-Speicher (`filesDir/fotos`), Aufnahmen vor der Bestätigung im App-Cache. Freigegebene Dateien werden über
