@@ -17,3 +17,8 @@ Für den Alltag mit Multiple Sklerose fehlte eine kompakte, werbefreie App, die 
 
 ## Entwickler
 - Armin Steinmair
+
+## Rechtliches & Lizenz
+- **Urheberrecht:** © 2026 Armin Steinmair. Alle Rechte vorbehalten (Quellcode nicht öffentlich).
+- **Technik & Drittanbieter:** Gebaut mit Kotlin und Jetpack Compose; verwendete Open-Source-Bibliotheken unterliegen ihren jeweiligen Lizenzen (u. a. Apache 2.0).
+- **Hinweis:** Die App dient ausschließlich der persönlichen Dokumentation. Sie ist kein Medizinprodukt und ersetzt keine ärztliche Diagnose oder Behandlung.
