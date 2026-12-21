@@ -1,9 +1,5 @@
-# MyelinLog-MS v0.76
+# MyelinLog-MS v0.76.1
 
-## Neu in 0.76
-- Beschwerden & Auslöser in drei Bereichen, Regler mit Live-Vorschau, ein Entfernen-Symbol pro Eintrag
-- Uhrzeit-Chips öffnen den System-Zeit-Wähler
-- Zeile „Erschöpfung 0/0“ entfernt
-- sechs Farb-Schemata, drei Schriftstufen
-- Bestätigungs-Knopf „Fertig“, Auswahl-Dialoge schließen mit „Schließen“
-- alle Texte in DE / IT / EN
+## Neu in 0.76.1
+- signierte Release-APK statt Debug-Build, Funktionsstand wie 0.76
+- Tester: Backup anlegen, Debug-App deinstallieren, APK installieren, Backup einspielen
